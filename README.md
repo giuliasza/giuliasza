@@ -1,4 +1,4 @@
-<img src="./perfil.jpeg" width="24%" align="right" />
+<img src="./slogan.jpeg" width="100%" align="center" />
 
 <div align="center">
 
@@ -12,8 +12,10 @@
 📖 Classic Lit & Romantasy • Semi-realism Artist 🎀
 </pre>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6F4E37?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giuliasza)
-[![Instagram](https://img.shields.io/badge/@mgiulia.tech-C49A6C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/giuliaszaa)
+<p align="center">
+  <a href="https://www.linkedin.com/in/giuliasza"><img src="https://img.shields.io/badge/LinkedIn-C82313?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/giuliaszaa"><img src="https://img.shields.io/badge/@mgiulia.tech-0066CC?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+</p>
 
 </div>
 
@@ -24,13 +26,13 @@
 ### ✧ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-6F4E37?style=flat-square&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-6F4E37?style=flat-square&logo=javascript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-8C6239?style=flat-square&logo=react&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-8C6239?style=flat-square&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Python-A67B5B?style=flat-square&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-A67B5B?style=flat-square&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-C49A6C?style=flat-square&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6" />
+  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=FACC15" />
+  <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=node.js&logoColor=339933" />
+  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=FACC15" />
+  <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=60A5FA" />
+  <img src="https://img.shields.io/badge/Figma-18181B?style=for-the-badge&logo=figma&logoColor=F24E1E" />
 </p>
 
 <details>
