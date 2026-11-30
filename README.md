@@ -1,4 +1,4 @@
-<img src="./perfil.png" width="24%" align="right" />
+<img src="./perfil.jpeg" width="24%" align="right" />
 
 <div align="center">
 
@@ -12,9 +12,8 @@
 📖 Classic Lit & Romantasy • Semi-realism Artist 🎀
 </pre>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-6F4E37?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USER)
-[![Portfolio](https://img.shields.io/badge/Portfolio-A67B5B?style=flat-square&logo=vercel&logoColor=white)](https://SEU-PORTFOLIO.vercel.app)
-[![Instagram](https://img.shields.io/badge/@mgiulia.tech-C49A6C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mgiulia.tech)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6F4E37?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/giuliasza)
+[![Instagram](https://img.shields.io/badge/@mgiulia.tech-C49A6C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/giuliaszaa)
 
 </div>
 
