@@ -58,7 +58,7 @@
 
 <p align="center">
   <a href="https://github.com/giuliasza">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=giuliasza&show_icons=true&hide=stars&include_all_commits=true&title_color=C82313&icon_color=0066CC&text_color=18181B&bg_color=00000000&border_color=18181B" alt="Giulia's GitHub Stats" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=giuliasza&show_icons=true&hide=stars&title_color=C82313&icon_color=0066CC&text_color=18181B&bg_color=00000000&border_color=18181B" alt="Giulia's GitHub Stats" />
   </a>
   <a href="https://github.com/giuliasza">
     <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giuliasza&layout=compact&title_color=C82313&text_color=18181B&bg_color=00000000&border_color=18181B" alt="Top Languages" />
