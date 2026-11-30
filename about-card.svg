@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 740 196" width="740" height="196">
+  <style>
+    .text {
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+      font-size: 14.5px;
+      fill: #18181B;
+    }
+    .bold { font-weight: 600; }
+    .dot { fill: #C82313; font-weight: 700; }
+  </style>
+
+  
+  <rect x="2" y="2" width="736" height="192" rx="12" fill="#FFFDF8" stroke="#18181B" stroke-width="1.5" />
+  
+  <rect x="18" y="24" width="4" height="148" rx="2" fill="#C82313" />
+
+  
+  <text x="38" y="44" class="text">💼  <tspan class="bold">Information Systems</tspan> @ UNINASSAU <tspan class="dot"> • </tspan> <tspan class="bold">Dev Intern</tspan> @ Recrut.AI</text>
+  <text x="38" y="76" class="text">💻  <tspan class="bold">Full-Stack Web</tspan> (React, TS, Node) <tspan class="dot"> • </tspan> <tspan class="bold">AI &amp; Bioinformatics</tspan> (Python)</text>
+  <text x="38" y="108" class="text">🔬  Published Researcher <tspan class="dot"> • </tspan> Google Student Ambassador <tspan class="dot"> • </tspan> PyLadies Bioinfo</text>
+  <text x="38" y="140" class="text">🏆  <tspan class="bold">3x Hackathon Podium Winner</tspan> (2026)</text>
+  <text x="38" y="172" class="text">📖  Classic Lit &amp; Romantasy <tspan class="dot"> • </tspan> Semi-realism Artist 🎀</text>
+</svg>
