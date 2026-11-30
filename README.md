@@ -1,48 +1,64 @@
-# Hello World! Bem-vinda(o) ao meu GitHub 👩🏻‍💻✨
+<img src="./perfil.png" width="24%" align="right" />
 
-Sou a **Maria Giulia**, estudante de Sistemas de Informação (UNINASSAU), Técnica em Programação de Jogos Digitais e uma desenvolvedora apaixonada por unir código, dados e impacto social. 
+<div align="center">
 
-Atualmente, sou Estagiária de Suporte na **Recrut.AI**, Embaixadora Estudantil do **Google (Google Student Ambassador)** e Pesquisadora de **Inteligência Artificial** (com foco em saúde pública).
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=32&duration=3500&pause=800&color=6F4E37&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=100&lines=Hello%2C+I'm+Maria+Giulia+%E2%9C%A7;Software+Dev+%26+AI+Researcher" alt="Typing SVG" />
 
-### 🚀 O que eu faço?
-- 🔭 Atualmente trabalhando com **Automação, PostgreSQL, IA e Suporte Técnico**.
-- 🌱 Estudando profundamente **Integração de LLMs, Modelos Bioinspirados e Data Science**.
-- 🏆 **Multicampeã de Hackathons:** 
-  - 🥇 1º Lugar no Make-a-Thon Friends Of Figma (UX/Acessibilidade).
-  - 🥇 1º Lugar no WoHackers (Figma Make & Web).
-  - 🥉 3º Lugar no HackaWoman UFPE (PWA Fullstack com IA e Cloud).
-- 💬 Pergunte-me sobre: **Hackathons, IA, Front-end ou Gestão de Tempo.**
-- 📫 Como falar comigo: [LinkedIn](https://www.linkedin.com/in/giuliasza) ou msgiuliamartins@gmail.com
+<pre>
+💼 Information Systems @ UNINASSAU • Dev Intern @ Recrut.AI
+💻 Full-Stack Web (React, TS, Node) • AI & Bioinformatics (Python)
+🔬 Published Researcher • Google Student Ambassador • PyLadies Bioinfo
+🏆 3x Hackathon Podium Winner (2026)
+📖 Classic Lit & Romantasy • Semi-realism Artist 🎀
+</pre>
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-6F4E37?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/SEU-USER)
+[![Portfolio](https://img.shields.io/badge/Portfolio-A67B5B?style=flat-square&logo=vercel&logoColor=white)](https://SEU-PORTFOLIO.vercel.app)
+[![Instagram](https://img.shields.io/badge/@mgiulia.tech-C49A6C?style=flat-square&logo=instagram&logoColor=white)](https://instagram.com/mgiulia.tech)
+
+</div>
+
+<br clear="right"/>
 
 ---
 
-### 🛠️ Tecnologias e Ferramentas
+### ✧ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white" />
-  <img src="https://img.shields.io/badge/Node.js-43853D?style=for-the-badge&logo=node.js&logoColor=white" />
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-6F4E37?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-6F4E37?style=flat-square&logo=javascript&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-8C6239?style=flat-square&logo=react&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-8C6239?style=flat-square&logo=node.js&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-A67B5B?style=flat-square&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/PostgreSQL-A67B5B?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Figma-C49A6C?style=flat-square&logo=figma&logoColor=white" />
 </p>
+
+<details>
+<summary><b>✦ Click to explore my research & featured work</b></summary>
+<br>
+
+| Area | Highlights |
+| :--- | :--- |
+| **AI & Research** | Published paper predicting Urban Heat Islands across 85 Recife neighborhoods • Undergraduate researcher in Bioinformatics & ML for Dengue forecasting |
+| **Software Engineering** | Software Development Intern at **Recrut.AI** building candidate-focused web features & AI-assisted workflows |
+| **Hackathons (2026)** | 🥇 Make-a-Thon Friends of Figma (UX/Accessibility) • 🥇 WoHackers (Web) • 🥉 HackaWoman UFPE (Full-Stack PWA + AI) |
+| **Community** | Google Student Ambassador (11k+ LinkedIn reach on AI literacy) • PyLadies Bioinfo member |
+
+</details>
 
 ---
 
-### 📊 Meus Status no GitHub
+### ✧ GitHub Activity
 
 <p align="center">
   <a href="https://github.com/giuliasza">
-    <img src="https://github-readme-stats.vercel.app/api?username=giuliasza&show_icons=true&theme=dracula&include_all_commits=true" alt="Estatísticas da Giulia" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=giuliasza&show_icons=true&hide=stars&include_all_commits=true&title_color=6F4E37&icon_color=A67B5B&text_color=555555&bg_color=00000000&border_color=D4A373" alt="Giulia's GitHub Stats" />
   </a>
   <a href="https://github.com/giuliasza">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=giuliasza&layout=compact&theme=dracula" alt="Top Linguagens" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giuliasza&layout=compact&title_color=6F4E37&text_color=555555&bg_color=00000000&border_color=D4A373" alt="Top Languages" />
   </a>
 </p>
-
----
-
-### 🐍 Minhas Contribuições
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/giuliasza/giuliasza/output/github-contribution-grid-snake.svg" alt="Snake animation" />
