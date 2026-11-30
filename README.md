@@ -1,8 +1,6 @@
-<img src="./slogan.jpeg" width="100%" align="center" />
-
 <div align="center">
-
-<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=32&duration=3500&pause=800&color=6F4E37&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=100&lines=Hello%2C+I'm+Maria+Giulia+%E2%9C%A7;Software+Dev+%26+AI+Researcher" alt="Typing SVG" />
+<img src="./slogan.jpeg" width="70%" align="center" />
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=32&duration=3500&pause=800&color=C82313&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=100&lines=Hello%2C+I'm+Maria+Giulia+%E2%9C%A7;Software+Dev+%26+AI+Researcher" alt="Typing SVG" />
 
 <pre>
 💼 Information Systems @ UNINASSAU • Dev Intern @ Recrut.AI
@@ -14,7 +12,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/giuliasza"><img src="https://img.shields.io/badge/LinkedIn-C82313?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/giuliaszaa"><img src="https://img.shields.io/badge/@mgiulia.tech-0066CC?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://instagram.com/giuliaszaa"><img src="https://img.shields.io/badge/@giuliaszaa-0066CC?style=for-the-badge&logo=instagram&logoColor=white" /></a>
 </p>
 
 </div>
