@@ -1,14 +1,25 @@
 <div align="center">
-<img src="./slogan.jpeg" width="100%" align="center" />
-<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=32&duration=3500&pause=800&color=C82313&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=100&lines=Hello%2C+I'm+Maria+Giulia+%E2%9C%A7;Software+Dev+%26+AI+Researcher" alt="Typing SVG" />
 
-<pre>
-💼 Information Systems @ UNINASSAU • Dev Intern @ Recrut.AI
-💻 Full-Stack Web (React, TS, Node) • AI & Bioinformatics (Python)
-🔬 Published Researcher • Google Student Ambassador • PyLadies Bioinfo
-🏆 3x Hackathon Podium Winner (2026)
-📖 Classic Lit & Romantasy • Semi-realism Artist 🎀
-</pre>
+<img src="./slogan.jpeg" width="85%" alt="digital art banner" />
+
+<br><br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Inconsolata&weight=600&size=30&duration=3500&pause=800&color=C82313&center=true&vCenter=true&multiline=true&repeat=false&width=680&height=95&lines=Hello%2C+I'm+Maria+Giulia+%E2%9C%A7;Software+Dev+%26+AI+Researcher" alt="Typing SVG" />
+
+</div>
+
+<br>
+
+<!-- COLUNA DA ESQUERDA: Card About Me -->
+<img src="./about-card.svg" width="70%" alt="About Maria Giulia" />
+
+### ✧ Featured Work
+
+> **[Saas Petshop](https://hora-do-pet-frontend.vercel.app)** — Full-stack pet service scheduling MVP with admin auth (`React` · `Tailwind` · `Node.js` · `PostgreSQL`)
+>
+> **[Urban Heat Islands Paper](https://bio10editora.com.br/bio10ed/catalog/view/210/159/575)** — Published data science study predicting heat risk across 85 Recife neighborhoods. Page 65/78. (`Python` · `Data Science`)
+
+<br clear="left"/>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/giuliasza"><img src="https://img.shields.io/badge/LinkedIn-C82313?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
@@ -24,18 +35,15 @@
 ### ✧ Tech Stack
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TypeScript-18181B?style=for-the-badge&logo=typescript&logoColor=3178C6" />
-  <img src="https://img.shields.io/badge/JavaScript-18181B?style=for-the-badge&logo=javascript&logoColor=FACC15" />
-  <img src="https://img.shields.io/badge/React-18181B?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-18181B?style=for-the-badge&logo=node.js&logoColor=339933" />
-  <img src="https://img.shields.io/badge/Python-18181B?style=for-the-badge&logo=python&logoColor=FACC15" />
-  <img src="https://img.shields.io/badge/PostgreSQL-18181B?style=for-the-badge&logo=postgresql&logoColor=60A5FA" />
-  <img src="https://img.shields.io/badge/Figma-18181B?style=for-the-badge&logo=figma&logoColor=F24E1E" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,tailwind,nodejs,py,postgres,figma&theme=light" alt="Tech Stack" />
 </p>
 
+
 <details>
-<summary><b>✦ Click to explore my research & featured work</b></summary>
-<br>
+  <summary>
+    <img src="https://img.shields.io/badge/%E2%9C%A6_EXPLORE_MY_RESEARCH_%26_PROJECTS_%E2%96%BE-C82313?style=for-the-badge" alt="Explore my research and projects" />
+  </summary>
+  <br>
 
 | Area | Highlights |
 | :--- | :--- |
@@ -52,10 +60,10 @@
 
 <p align="center">
   <a href="https://github.com/giuliasza">
-    <img height="150" src="https://github-readme-stats.vercel.app/api?username=giuliasza&show_icons=true&hide=stars&include_all_commits=true&title_color=6F4E37&icon_color=A67B5B&text_color=555555&bg_color=00000000&border_color=D4A373" alt="Giulia's GitHub Stats" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api?username=giuliasza&show_icons=true&hide=stars&include_all_commits=true&title_color=C82313&icon_color=0066CC&text_color=18181B&bg_color=00000000&border_color=18181B" alt="Giulia's GitHub Stats" />
   </a>
   <a href="https://github.com/giuliasza">
-    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giuliasza&layout=compact&title_color=6F4E37&text_color=555555&bg_color=00000000&border_color=D4A373" alt="Top Languages" />
+    <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=giuliasza&layout=compact&title_color=C82313&text_color=18181B&bg_color=00000000&border_color=18181B" alt="Top Languages" />
   </a>
 </p>
 
